@@ -1,12 +1,20 @@
 # just-volleyball-mods
 
-Unofficial fan-made mods for Just Volleyball, kept separate from the core library and from the textures and models assets repository.
+Unofficial fan-made mods for Just Volleyball, written by authors other than Ashtonite365.
+
+Ashtonite365's own mods (Core, including Goofy Lib; Resource Loader; Sound Manager; Performance Tweaks) live in [just-volleyball-core](https://github.com/Ashtonite365/just-volleyball-core), each in its own folder and each released with a signed tag. Packs and models live in [just-volleyball-assets](https://github.com/Ashtonite365/just-volleyball-assets).
 
 **This is an unofficial fan project.** It is not affiliated with, endorsed by, or supported by the developers of Just Volleyball. Original work only. Never add official game files (the executable, `.pck`, or extracted game assets) here.
 
-## Layout
+## Accepted mods
 
-Each published mod gets its own top-level folder:
+None yet. Mods published here are accepted by Ashtonite365 but are **not signed** by Ashtonite365.
+
+## How a mod gets accepted
+
+1. Open an issue or a pull request on this repository with the mod (source, a short README that says what it does and how to install it, and a changelog).
+2. Ashtonite365 reviews it.
+3. If it is accepted, it is added here in its own top-level folder:
 
 ```
 <mod-name>/
@@ -18,22 +26,13 @@ Each published mod gets its own top-level folder:
 
 If a released file is later replaced by a fix, the old file is moved into that mod's `archive/` folder rather than deleted, so older references keep working.
 
-## Status
+Install Core from [just-volleyball-core](https://github.com/Ashtonite365/just-volleyball-core), then follow the README inside the specific mod folder. Close the game before copying files; keep your own configs and packs.
 
-| mod | version | path |
-|-----|---------|------|
-| Loader | 1.0.0 | `loader/` |
-| Goofy | 1.2.0 | `goofy/` |
-| Shots | cc1ef08 | `shots/` |
+## Older copy in this repository
 
-## Install basics (once mods are published)
-
-1. Install the unofficial core from https://github.com/Ashtonite365/just-volleyball-core (once that repository has a published release).
-2. Close Just Volleyball.
-3. Back up `mods` and follow the README inside the specific mod folder.
-4. Keep your own configs and packs. Confirm the file hashes after copying.
+`shots/` is an older copy of the Shots library, kept here until Shots is released in [just-volleyball-core](https://github.com/Ashtonite365/just-volleyball-core). It is not an accepted third-party mod.
 
 Related repositories:
 
-- Core: https://github.com/Ashtonite365/just-volleyball-core
+- Official mods (signed by Ashtonite365): https://github.com/Ashtonite365/just-volleyball-core
 - Textures and models: https://github.com/Ashtonite365/just-volleyball-assets
