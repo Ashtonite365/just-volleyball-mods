@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "hello_volleyball",
+      "name": "Beginner Example Mod",
+      "version": "1.0.0",
+      "author": "Ashtonite365",
+      "description": "Standalone example script mod demonstrating the Core 2.0 Mod API.",
+      "source": "official",
+      "min_core": "2.0.0",
+      "sha256": "73edb9cab5bf38c00ab3731a83d32b834218a1f27252825f61ef32cd6cab5627",
+      "path": "mods/beginner_example",
+      "files": [
+        "README.md",
+        "data/greetings.txt",
+        "mod.gd",
+        "mod.json"
+      ],
+      "requires": [],
+      "conflicts": []
+    }
+  ]
+}

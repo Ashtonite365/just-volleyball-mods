@@ -1,0 +1,6 @@
+jv-version-manifest-v1
+seq 1
+min_core 2.0.0
+min_jvlaunch 1.0.5
+min_pins_seq 15
+release_url https://github.com/Ashtonite365/just-volleyball-mods/releases/latest

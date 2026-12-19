@@ -1,0 +1,16 @@
+{
+  "id": "hello_volleyball",
+  "name": "Hello Volleyball (Beginner Example)",
+  "version": "1.0.0",
+  "enabled": true,
+  "priority": 0,
+  "dependencies": {
+    "core": ">=2.0.0"
+  },
+  "optional_dependencies": {
+    "shots": ">=1.0.0"
+  },
+  "readable_paths": [
+    "data"
+  ]
+}

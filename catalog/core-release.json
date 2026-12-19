@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "core_version": "2.0.0",
+  "installer_version": "2.0.0",
+  "installer_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/JVModInstaller.exe",
+  "installer_sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/JVModInstaller.exe.sig",
+  "installer_sha256": "45e8705b1de40fbb9432c81485ab63224e46beb8eba181591e610faaa9840113",
+  "assets": [
+    {
+      "dest": "mods/bin/libjvm_core.windows.template_release.x86_64.dll",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/libjvm_core.windows.template_release.x86_64.dll",
+      "sha256": "1e2924fca5f21e8f1a03e7aab37418e86dfec689c1ee6895322e073969f3e656",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/libjvm_core.windows.template_release.x86_64.dll.sig"
+    },
+    {
+      "dest": "mods/bin/libjvm_goofy.windows.template_release.x86_64.dll",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/libjvm_goofy.windows.template_release.x86_64.dll",
+      "sha256": "88e08acde4ad672de581e7f12ff9aaaea0ca8a4953509602357b2ab6dd9366de",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/libjvm_goofy.windows.template_release.x86_64.dll.sig"
+    },
+    {
+      "dest": "jvcore_qol/jvcore_qol.dll",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvcore_qol.dll",
+      "sha256": "3c024dea03074c276982f6b5ff9ac6c92fd554ad7f427f45758bc6712f815a5a",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvcore_qol.dll.sig"
+    },
+    {
+      "dest": "cerverus/cerverus.dll",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/cerverus.dll",
+      "sha256": "5ca9e2a8653c5e7dd9547390b4a9f39da19fe7eef6f09407a16eb9d314ed5c37",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/cerverus.dll.sig"
+    },
+    {
+      "dest": "mods/bin/cerverus_sensor.dll",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/cerverus_sensor.dll",
+      "sha256": "5d7530e9a0a81863c3e374bb801d2529eb80d333049d8db7ee8c0c5d6a7f0895",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/cerverus_sensor.dll.sig"
+    },
+    {
+      "dest": "JVLaunch.exe",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/JVLaunch.exe",
+      "sha256": "7beb92216963967ab1d344b21cfd7f67b4e8258e6ab7ecec5d42fc6764eee828",
+      "sig_kind": "sidecar",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/JVLaunch.exe.sig"
+    },
+    {
+      "dest": "cerverus/pins.txt",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/pins.txt",
+      "sha256": "b9065e2ab4515d6deef6a8227f388c37d4e901b5e538d08d7afc88bcfce458b5",
+      "sig_kind": "pins",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/pins.txt.sig"
+    },
+    {
+      "dest": "cerverus/manifests/jv-1.1.8-27531346.txt",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jv-1.1.8-27531346.txt",
+      "sha256": "24179113795310e1da77a762d2a316b020b5fa132282ad5ba81986dab957185f",
+      "sig_kind": "bare",
+      "sig_url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jv-1.1.8-27531346.txt.sig"
+    },
+    {
+      "dest": "override.cfg",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/override.cfg",
+      "sha256": "fb2b1fdc67fce6b3f9341a56906fa7076a15dfd4e041b3fd1afdb4927e9fc0db",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/bootstrap.gd",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/bootstrap.gd",
+      "sha256": "33587e70f0b999ae4d781c19a1af0bd519e1d6332a02de1d99ae2fa74e555611",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/pins.json",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/pins.json",
+      "sha256": "219b60b59fd78661eecb2738f6554378cc8fc8f8c9ca69d22e3e745b0b1bb091",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/bin/jvm_core.gdextension",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvm_core.gdextension",
+      "sha256": "3b2158fe6477e26080c0f79768b129aaf0567220a2620d0f3f5a13860a41a16c",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/bin/jvm_core.jvlib.json",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvm_core.jvlib.json",
+      "sha256": "4d29f232798737e141c77f958247f05375e6c826715dc08fb4d834f60293c24e",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/bin/jvm_goofy.gdextension",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvm_goofy.gdextension",
+      "sha256": "7ce0e81887bb4ab78351f3d940ede43149b323f7d1ef14426a306e9188b9b9cb",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "mods/bin/jvm_goofy.jvlib.json",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvm_goofy.jvlib.json",
+      "sha256": "f9590dc7728eaa987bffbeeb32893c8e732e890aa1d9c555be4280879fa43f33",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "jvcore_qol/override.cfg",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/qol_override.cfg",
+      "sha256": "84de1656da3f344a8fc1300f2bd9f71419d8902bde2f8ed5026a96772178267c",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "jvcore_qol/boot.gd",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/boot.gd",
+      "sha256": "80e60175e32140901814e2b262d07bb62da0b6a096a37fad7bf0b9a7d9ef9dc6",
+      "sig_kind": "none"
+    },
+    {
+      "dest": "jvcore_qol/jvcore_qol.gdextension",
+      "url": "https://github.com/Ashtonite365/just-volleyball-mods/releases/download/v2.0.0/jvcore_qol.gdextension",
+      "sha256": "f63790c395da428709550a211d9dcf2320b67c8cbf9e65643665cde9197a6f3a",
+      "sig_kind": "none"
+    }
+  ]
+}
